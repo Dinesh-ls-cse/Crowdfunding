@@ -1,0 +1,246 @@
+/* donations.css */
+/* Base Styles */
+.donate-hero {
+  background: linear-gradient(rgb(1, 100, 11), rgba(0, 255, 34, 0.6)),
+    url('../images/donate-bg.jpg') center/cover;
+  color: white;
+  padding: 6rem 0;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+.donate-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  animation: slideUp 0.8s ease;
+}
+
+.donate-container {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+  animation: fadeIn 1s ease-in;
+}
+
+.donate-sidebar {
+  flex: 1;
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.donate-form-container {
+  flex: 2;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(20px);
+  animation: slideUp 0.6s ease forwards;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: #4CAF50;
+  transition: width 0.5s ease;
+}
+
+/* Donation Steps */
+.donate-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #666;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.step.active .step-number {
+  background-color: #4CAF50;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+.step-number {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.step-line {
+  flex: 1;
+  height: 2px;
+  background-color: #eee;
+  margin: 0 1rem;
+}
+
+/* Form Steps */
+.form-step {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.form-step.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Donation Amounts */
+.donation-amounts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.amount-btn {
+  padding: 1.5rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background-color: transparent;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.amount-btn:hover,
+.amount-btn.active {
+  border-color: #4CAF50;
+  background-color: #4CAF50;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.custom-amount {
+  margin: 2rem 0;
+}
+
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+.input-with-icon input {
+  padding-left: 40px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-with-icon input:focus {
+  border-color: #4CAF50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.3);
+}
+
+/* Payment Methods */
+.payment-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.payment-option {
+  border: 2px solid #ddd;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.3s, transform 0.3s;
+}
+
+.payment-option:hover {
+  border-color: #4CAF50;
+  transform: translateY(-2px);
+}
+
+.payment-option input:checked + .option-icon {
+  color: #4CAF50;
+}
+
+.option-icon {
+  margin-right: 1rem;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Success Message */
+.donation-success {
+  text-align: center;
+  padding: 4rem 0;
+  animation: slideUp 0.6s ease;
+}
+
+.success-icon {
+  font-size: 4rem;
+  color: #4CAF50;
+  margin-bottom: 2rem;
+  animation: pulse 1s ease infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .donate-container {
+    flex-direction: column;
+  }
+  
+  .donation-amounts,
+  .payment-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

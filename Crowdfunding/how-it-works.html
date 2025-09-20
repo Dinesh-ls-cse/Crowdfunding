@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - FundRaiser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/how-it-works.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Crowd</span>FundRaiser</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campaigns.html">Campaigns</a></li>
+                    <li><a href="how-it-works.html" class="active">How It Works</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>How It Works</h1>
+            <p>Simple steps to start or support a fundraising campaign</p>
+        </div>
+    </section>
+
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="section-intro animate-fade-in">
+                <h2>Fundraising Made Simple</h2>
+                <p>FundRaiser connects people with causes that matter. Whether you're raising money or donating to help others, our platform makes the process easy, secure, and effective.</p>
+            </div>
+
+            <div class="process-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="fundraisers">For Fundraisers</button>
+                    <button class="tab-btn" data-tab="donors">For Donors</button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- For Fundraisers Tab -->
+                    <div class="tab-pane active" id="fundraisers-tab">
+                        <div class="steps-container">
+                            <div class="step animate-slide-up">
+                                <div class="step-icon">
+                                    <i class="fas fa-user-plus"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Create an Account</h3>
+                                    <p>Sign up for free and set up your profile. Our simple registration process takes less than 2 minutes. All you need is your name, email, and a secure password.</p>
+                                    <a href="register.html" class="btn btn-outline">Create Account</a>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" style="animation-delay: 0.2s;">
+                                <div class="step-icon">
+                                    <i class="fas fa-edit"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Create a Campaign</h3>
+                                    <p>Tell your story, set a funding goal, and add compelling images or videos. The more details you provide, the more likely you are to connect with donors and reach your goal.</p>
+                                    <a href="create-campaign.html" class="btn btn-outline">Start a Campaign</a>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" 
+                                 style="animation-delay: 0.4s; cursor: pointer;" 
+                                 onclick="shareToAllApps()">
+                                <div class="step-icon">
+                                    <i class="fas fa-share-alt"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Share with Others</h3>
+                                    <p>Share your campaign on social media, email, and messaging apps to reach more people. Our platform makes it easy to spread the word and track your campaign's performance.</p>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" style="animation-delay: 0.6s;">
+                                <a href="donations.html" style="text-decoration: none; color: inherit;">
+                                <div class="step-icon">
+                                    <i class="fas fa-hand-holding-usd"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Collect Donations</h3>
+                                    <p>Receive funds directly to your account as people donate. Manage your campaign, post updates, and thank your donors to keep them engaged throughout your journey.</p>
+                                </a> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- For Donors Tab -->
+                    <div class="tab-pane" id="donors-tab">
+                        <div class="steps-container">
+                            <div class="step animate-slide-up">
+                                <div class="step-icon">
+                                    <i class="fas fa-search"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Browse Campaigns</h3>
+                                    <p>Explore campaigns by category, location, or trending projects. Our search and filter tools help you find causes that align with your interests and values.</p>
+                                    <a href="campaigns.html" class="btn btn-outline">Browse Campaigns</a>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" style="animation-delay: 0.2s;">
+                                <div class="step-icon">
+                                    <i class="fas fa-credit-card"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Make a Donation</h3>
+                                    <p>Contribute any amount to campaigns that inspire you. Our secure payment system accepts credit cards, debit cards, and other payment methods to make donating easy.</p>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" style="animation-delay: 0.4s;">
+                                <div class="step-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Get Updates</h3>
+                                    <p>Receive updates on how your donation is making an impact. Campaign organizers will keep you informed about their progress and how funds are being used.</p>
+                                </div>
+                            </div>
+
+                            <div class="step animate-slide-up" style="animation-delay: 0.6s;">
+                                <div class="step-icon">
+                                    <i class="fas fa-share"></i>
+                                </div>
+                                <div class="step-content">
+                                    <h3>Share the Cause</h3>
+                                    <p>Help campaigns reach more people by sharing them with your network. Your support extends beyond donations when you spread the word about causes you believe in.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="platform-features">
+        <div class="container">
+            <h2 class="section-title">Platform Features</h2>
+            <div class="features-grid">
+                <div class="feature-card animate-fade-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure Payments</h3>
+                    <p>Our platform uses industry-standard encryption and secure payment processing to protect your financial information.</p>
+                </div>
+
+                <div class="feature-card animate-fade-in" style="animation-delay: 0.1s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Low Platform Fees</h3>
+                    <p>We keep our fees low so more of your donation goes directly to the causes you support.</p>
+                </div>
+
+                <div class="feature-card animate-fade-in" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Real-time Analytics</h3>
+                    <p>Track your campaign's performance with detailed analytics on donations, traffic sources, and donor demographics.</p>
+                </div>
+
+                <div class="feature-card animate-fade-in" style="animation-delay: 0.3s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Create and manage campaigns on the go with our fully responsive website that works on all devices.</p>
+                </div>
+
+                <div class="feature-card animate-fade-in" style="animation-delay: 0.4s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>Invite team members to help manage your campaign and reach your fundraising goals faster.</p>
+                </div>
+
+                <div class="feature-card animate-fade-in" style="animation-delay: 0.5s;">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Donor Engagement</h3>
+                    <p>Communicate with donors through updates, comments, and personalized thank-you messages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About FundRaiser</h3>
+                    <p>FundRaiser is a platform dedicated to helping individuals and organizations raise funds for causes that matter.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="campaigns.html">Campaigns</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="campaigns.html?category=education">Education</a></li>
+                        <li><a href="campaigns.html?category=medical">Medical</a></li>
+                        <li><a href="campaigns.html?category=environment">Environment</a></li>
+                        <li><a href="campaigns.html?category=community">Community</a></li>
+                        <li><a href="campaigns.html?category=emergency">Emergency Relief</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fundraiser St,Trichy,TamilNadu.</p>
+                    <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                    <p><i class="fas fa-envelope"></i> info@fundraiser.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FundRaiser. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="js/main.js"></script>
+    <script src="js/how-it-works.js"></script>
+</body>
+</html>

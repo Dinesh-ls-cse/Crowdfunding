@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaigns - FundRaiser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/campaigns.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Crowd</span>FundRaiser</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campaigns.html" class="active">Campaigns</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Campaigns</h1>
+            <p>Discover causes that need your support</p>
+        </div>
+    </section>
+
+    <section class="campaigns-section">
+        <div class="container">
+            <div class="campaigns-filters">
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Search campaigns...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="filter-container">
+                    <div class="filter-group">
+                        <label for="category-filter">Category</label>
+                        <select id="category-filter">
+                            <option value="">All Categories</option>
+                            <option value="education">Education</option>
+                            <option value="medical">Medical</option>
+                            <option value="environment">Environment</option>
+                            <option value="community">Community</option>
+                            <option value="emergency">Emergency Relief</option>
+                            <option value="animals">Animals</option>
+                            <option value="arts">Arts & Culture</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="sort-filter">Sort By</label>
+                        <select id="sort-filter">
+                            <option value="newest">Newest</option>
+                            <option value="ending-soon">Ending Soon</option>
+                            <option value="most-funded">Most Funded</option>
+                            <option value="percentage">Highest Percentage</option>
+                            <option value="alphabetical">Alphabetical</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="location-filter">Location</label>
+                        <select id="location-filter">
+                            <option value="">All Locations</option>
+                            <option value="usa">United States</option>
+                            <option value="europe">Europe</option>
+                            <option value="asia">Asia</option>
+                            <option value="africa">Africa</option>
+                            <option value="australia">Australia</option>
+                        </select>
+                    </div>
+                </div>
+                <button id="apply-filters" class="btn btn-primary">Apply Filters</button>
+            </div>
+
+            <div class="campaigns-grid" id="campaigns-grid">
+                <?php include 'php/display_campaigns.php'; ?>
+            </div>
+
+           
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content animate-fade-in">
+                <h2>Have a Cause That Needs Support?</h2>
+                <p>Start your own fundraising campaign and make a difference today.</p>
+                <div class="cta-buttons">
+                    <a href="create-campaign.html" class="btn btn-primary">Start a Campaign</a>
+                    <a href="how-it-works.html" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About FundRaiser</h3>
+                    <p>FundRaiser is a platform dedicated to helping individuals and organizations raise funds for causes that matter.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="campaigns.html">Campaigns</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="campaigns.html?category=education">Education</a></li>
+                        <li><a href="campaigns.html?category=medical">Medical</a></li>
+                        <li><a href="campaigns.html?category=environment">Environment</a></li>
+                        <li><a href="campaigns.html?category=community">Community</a></li>
+                        <li><a href="campaigns.html?category=emergency">Emergency Relief</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fundraiser St, Trichy, TamilNadu.</p>
+                    <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                    <p><i class="fas fa-envelope"></i> info@fundraiser.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FundRaiser. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/campaigns.js"></script>
+</body>
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Campaign - FundRaiser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/campaign.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Crowd</span>FundRaiser</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campaigns.html">Campaigns</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Create a Campaign</h1>
+            <p>Start raising funds for your cause or project</p>
+        </div>
+    </section>
+
+    <section class="create-campaign-section">
+        <div class="container">
+            <div class="campaign-form-container animate-fade-in">
+                <div class="form-progress">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Basic Info</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Story & Media</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Goals & Rewards</div>
+                    </div>
+                    <!-- <div class="progress-line"></div>
+                    <div class="progress-step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Review & Submit</div>
+                    </div> -->
+                </div>
+
+                <form id="campaign-form" action="api/create_campaign.php" method="post" enctype="multipart/form-data">
+                    <!-- Step 1: Basic Information -->
+                    <div class="form-step active" data-step="1">
+                        <h2>Basic Information</h2>
+                        <p>Let's start with the basic details of your campaign.</p>
+                        
+                        <div class="form-group">
+                            <label for="campaign_title">Campaign Title*</label>
+                            <input type="text" id="campaign_title" name="campaign_title" required>
+                            <small>Choose a clear, attention-grabbing title (max 60 characters)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="campaign_category">Category*</label>
+                            <select id="campaign_category" name="campaign_category" required>
+                                <option value="">Select a category</option>
+                                <option value="education">Education</option>
+                                <option value="medical">Medical</option>
+                                <option value="environment">Environment</option>
+                                <option value="community">Community</option>
+                                <option value="emergency">Emergency Relief</option>
+                                <option value="animals">Animals</option>
+                                <option value="arts">Arts & Culture</option>
+                                <option value="business">Business & Startups</option>
+                                <option value="sports">Sports</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="campaign_location">Location*</label>
+                            <input type="text" id="campaign_location" name="campaign_location" required>
+                            <small>Enter the city, state, or country where your campaign is based</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="campaign_tagline">Tagline*</label>
+                            <input type="text" id="campaign_tagline" name="campaign_tagline" required>
+                            <small>A brief, catchy one-liner that describes your campaign (max 100 characters)</small>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="btn btn-primary next-step">Continue</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Story & Media -->
+                    <div class="form-step" data-step="2">
+                        <h2>Story & Media</h2>
+                        <p>Tell your story and add compelling visuals to engage potential donors.</p>
+                        
+                        <div class="form-group">
+                            <label for="campaign_description">Campaign Description*</label>
+                            <textarea id="campaign_description" name="campaign_description" rows="6" required></textarea>
+                            <small>Explain what your campaign is about and why people should support it</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Campaign Image*</label>
+                            <div class="file-upload">
+                                <div class="file-upload-preview">
+                                    <img id="image-preview" src="/placeholder.svg?height=200&width=400" alt="Campaign Image Preview">
+                                </div>
+                                <div class="file-upload-input">
+                                    <input type="file" id="campaign_image" name="campaign_image" accept="image/*" required>
+                                    <label for="campaign_image" class="btn btn-outline">
+                                        <i class="fas fa-upload"></i> Choose Image
+                                    </label>
+                                    <small>Upload a high-quality image (recommended size: 1200x630px, max 5MB)</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Additional Images (Optional)</label>
+                            <div class="file-upload">
+                                <div class="file-upload-input">
+                                    <input type="file" id="additional_images" name="additional_images[]" accept="image/*" multiple>
+                                    <label for="additional_images" class="btn btn-outline">
+                                        <i class="fas fa-images"></i> Add More Images
+                                    </label>
+                                    <small>You can upload up to 5 additional images (max 5MB each)</small>
+                                </div>
+                                <div class="additional-images-preview" id="additional-images-preview"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="campaign_video">Video URL (Optional)</label>
+                            <input type="url" id="campaign_video" name="campaign_video">
+                            <small>Add a YouTube or Vimeo URL to enhance your campaign</small>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="btn btn-outline prev-step">Back</button>
+                            <button type="button" class="btn btn-primary next-step">Continue</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Goals & Rewards -->
+                    <div class="form-step" data-step="3">
+                        <h2>Goals & Rewards</h2>
+                        <p>Set your funding goal and create rewards for your supporters.</p>
+                        
+                        <div class="form-group">
+                            <label for="funding_goal">Funding Goal*</label>
+                            <div class="input-with-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                                <input type="number" id="funding_goal" name="funding_goal" min="100" required>
+                            </div>
+                            <small>Set a realistic goal that covers your needs (minimum $100)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="campaign_deadline">Campaign Deadline*</label>
+                            <input type="date" id="campaign_deadline" name="campaign_deadline" required>
+                            <small>Choose a deadline for your campaign (recommended: 30-60 days from today)</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Reward Tiers (Optional)</label>
+                            <div class="rewards-container" id="rewards-container">
+                                <div class="reward-tier">
+                                    <div class="reward-header">
+                                        <h4>Reward #1</h4>
+                                        <button type="button" class="btn-remove-reward"><i class="fas fa-times"></i></button>
+                                    </div>
+                                    <div class="reward-body">
+                                        <div class="form-group">
+                                            <label>Reward Title</label>
+                                            <input type="text" name="reward_title[]" placeholder="e.g., Early Bird Special">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Pledge Amount ($)</label>
+                                            <input type="number" name="reward_amount[]" min="1">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>Description</label>
+                                            <textarea name="reward_description[]" rows="3" placeholder="Describe what donors will receive"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="button" id="add-reward" class="btn btn-outline btn-sm">
+                                <i class="fas fa-plus"></i> Add Another Reward
+                            </button>
+                        </div>
+                        
+                        <div class="form-buttons">
+                            <button type="button" class="btn btn-outline prev-step">Back</button>
+                            <button type="submit" class="btn btn-primary">Submit Campaign</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="campaign-tips">
+                <h3>Tips for a Successful Campaign</h3>
+                <ul class="tips-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Be Clear and Specific</h4>
+                            <p>Clearly explain what your campaign is for and how the funds will be used.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Use High-Quality Images</h4>
+                            <p>Visual content is crucial for engaging potential donors.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Tell Your Story</h4>
+                            <p>Share your personal connection to the cause to create an emotional connection.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Set a Realistic Goal</h4>
+                            <p>Make sure your funding goal matches your actual needs.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Share on Social Media</h4>
+                            <p>Promote your campaign across your social networks to reach more people.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About FundRaiser</h3>
+                    <p>FundRaiser is a platform dedicated to helping individuals and organizations raise funds for causes that matter.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="campaigns.html">Campaigns</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="campaigns.html?category=education">Education</a></li>
+                        <li><a href="campaigns.html?category=medical">Medical</a></li>
+                        <li><a href="campaigns.html?category=environment">Environment</a></li>
+                        <li><a href="campaigns.html?category=community">Community</a></li>
+                        <li><a href="campaigns.html?category=emergency">Emergency Relief</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fundraiser St,Trichy,TamilNadu.</p>
+                    <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                    <p><i class="fas fa-envelope"></i> info@fundraiser.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FundRaiser. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/campaign.js"></script>
+    <script src="js/create-campaign.js"></script>
+</body>
+</html>
+

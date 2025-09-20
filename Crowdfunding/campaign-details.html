@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaign Details - FundRaiser</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/campaign-details.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Crowd</span>FundRaiser</a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="campaigns.html" class="active">Campaigns</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="campaign-details-section">
+        <div class="container">
+            <div class="campaign-header">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> &gt; 
+                    <a href="campaigns.html">Campaigns</a> &gt; 
+                    <span id="campaign-title">School Supplies for Children</span>
+                </div>
+                <div class="campaign-title-container">
+                    <h1 id="campaign-title-heading">School Supplies for Children</h1>
+                    <div class="campaign-category" id="campaign-category">Education</div>
+                </div>
+                <div class="campaign-meta">
+                    <div class="campaign-creator">
+                        
+                        <div class="creator-info">
+                            <p>Created by</p>
+                            <h4 id="creator-name">John Smith</h4>
+                        </div>
+                    </div>
+                    <div class="campaign-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="campaign-location">New York, USA</span>
+                    </div>
+                    <div class="campaign-date">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span id="campaign-date">Started on April 15, 2023</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="campaign-content">
+                <div class="campaign-main">
+                    <div class="campaign-images">
+                        <div class="main-image">
+                            <img src="images/campaign1.png" alt="Campaign Image" id="main-campaign-image">
+                        </div>
+                    </div>
+
+                    <div class="campaign-tabs">
+                        <div class="tab-buttons">
+                            <button class="tab-btn active" data-tab="story">Story</button>
+                            <button class="tab-btn" data-tab="updates">Updates <span class="count">3</span></button>
+                            <button class="tab-btn" data-tab="comments">Comments <span class="count">12</span></button>
+                            <button class="tab-btn" data-tab="donors">Donors <span class="count">48</span></button>
+                        </div>
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="story-tab">
+                                <div class="campaign-story" id="campaign-story">
+                                    <h2>Help Provide School Supplies for Underprivileged Children</h2>
+                                    <p>Every child deserves the tools they need to succeed in school. Unfortunately, many children from low-income families start the school year without basic supplies like notebooks, pencils, backpacks, and calculators.</p>
+                                    
+                                    <p>This campaign aims to provide school supplies for 500 underprivileged children in our community. Your donation will help ensure that these children have the materials they need to participate fully in their education and reach their potential.</p>
+                                    
+                                    <h3>The Problem</h3>
+                                    <p>Many families in our community struggle to afford basic school supplies, which can cost an average of $100 per child. Without these tools, children face barriers to learning and may feel embarrassed or excluded in the classroom.</p>
+                                    
+                                    <h3>Our Solution</h3>
+                                    <p>We will work with local schools to identify children in need and provide them with backpacks filled with age-appropriate supplies, including:</p>
+                                    <ul>
+                                        <li>Notebooks and composition books</li>
+                                        <li>Pencils, pens, markers, and crayons</li>
+                                        <li>Rulers, scissors, and glue sticks</li>
+                                        <li>Calculators for older students</li>
+                                        <li>Quality backpacks to carry all supplies</li>
+                                    </ul>
+                                    
+                                    <h3>Impact</h3>
+                                    <p>Your donation will have a direct impact on a child's educational experience. With the right supplies, students can:</p>
+                                    <ul>
+                                        <li>Participate fully in classroom activities</li>
+                                        <li>Complete homework assignments</li>
+                                        <li>Feel confident and prepared at school</li>
+                                        <li>Focus on learning rather than worrying about supplies</li>
+                                    </ul>
+                                    
+                                    <h3>How Your Donation Helps</h3>
+                                    <ul>
+                                        <li>$25 provides basic supplies for one child</li>
+                                        <li>$50 provides a complete supply kit and backpack</li>
+                                        <li>$250 supports five children with full kits</li>
+                                        <li>$1,000 helps an entire classroom</li>
+                                    </ul>
+                                    
+                                    <p>Every donation, no matter the size, makes a difference. Together, we can ensure that all children have the tools they need to succeed in school.</p>
+                                    
+                                    <h3>Thank You!</h3>
+                                    <p>Thank you for considering our campaign. Your support will help create equal educational opportunities for children in our community.</p>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="updates-tab">
+                                <div class="campaign-updates">
+                                    <div class="update">
+                                        <div class="update-header">
+                                            <h3>First Delivery Complete!</h3>
+                                            <span class="update-date">May 10, 2023</span>
+                                        </div>
+                                        <div class="update-content">
+                                            <p>We're excited to announce that we delivered the first 100 backpacks filled with supplies to Lincoln Elementary School today! The smiles on the children's faces were priceless. Thank you to all who have donated so far—you're making a real difference.</p>
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="update">
+                                        <div class="update-header">
+                                            <h3>Halfway to Our Goal!</h3>
+                                            <span class="update-date">April 25, 2023</span>
+                                        </div>
+                                        <div class="update-content">
+                                            <p>Thanks to your incredible support, we've reached 50% of our funding goal! We've already purchased supplies for 250 children and are working on organizing them into backpacks. We're still accepting donations to reach our goal of helping 500 children.</p>
+                                        </div>
+                                    </div>
+                                    <div class="update">
+                                        <div class="update-header">
+                                            <h3>Campaign Launch</h3>
+                                            <span class="update-date">April 15, 2023</span>
+                                        </div>
+                                        <div class="update-content">
+                                            <p>We're officially launching our campaign to provide school supplies for 500 underprivileged children in our community. Please share this campaign with your friends and family to help us reach our goal!</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="comments-tab">
+                                <div class="campaign-comments">
+                                    <div class="comment-form">
+                                        <h3>Leave a Comment</h3>
+                                        <form id="comment-form">
+                                            <textarea placeholder="Write your comment here..." required></textarea>
+                                            <button type="submit" class="btn btn-primary">Post Comment</button>
+                                        </form>
+                                    </div>
+                                    <div class="comments-list">
+                                        <div class="comment">
+                                            
+                                            <div class="comment-content">
+                                                <div class="comment-header">
+                                                    <h4>Sarah Johnson</h4>
+                                                    <span>May 12, 2023</span>
+                                                </div>
+                                                <p>What a wonderful initiative! I donated because I remember how important having the right supplies was for my own children's confidence at school.</p>
+                                                <div class="comment-actions">
+                                                    <button class="btn-like"><i class="fas fa-thumbs-up"></i> 5</button>
+                                                    <button class="btn-reply">Reply</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="comment">
+                                            
+                                            <div class="comment-content">
+                                                <div class="comment-header">
+                                                    <h4>Michael Chen</h4>
+                                                    <span>May 8, 2023</span>
+                                                </div>
+                                                <p>I'm a teacher at one of the schools that will benefit from this campaign. I see firsthand how much of a difference these supplies make. Thank you for organizing this!</p>
+                                                <div class="comment-actions">
+                                                    <button class="btn-like"><i class="fas fa-thumbs-up"></i> 12</button>
+                                                    <button class="btn-reply">Reply</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Additional comments would be loaded here -->
+                                    </div>
+                                    <div class="load-more">
+                                        <button class="btn btn-outline">Load More Comments</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="donors-tab">
+                                <div class="campaign-donors">
+                                    <h3>Recent Donors</h3>
+                                    <div class="donors-list">
+                                        <div class="donor">
+                                            
+                                            <div class="donor-info">
+                                                <h4>Robert Wilson</h4>
+                                                <p class="donation-amount">$250</p>
+                                                <p class="donation-date">May 14, 2023</p>
+                                            </div>
+                                            <div class="donor-message">
+                                                <p>Happy to support such a worthy cause!</p>
+                                            </div>
+                                        </div>
+                                        <div class="donor">
+                                            
+                                            <div class="donor-info">
+                                                <h4>Emily Rodriguez</h4>
+                                                <p class="donation-amount">$100</p>
+                                                <p class="donation-date">May 13, 2023</p>
+                                            </div>
+                                            <div class="donor-message">
+                                                <p>Education is so important. Good luck with the campaign!</p>
+                                            </div>
+                                        </div>
+                                        <div class="donor">
+                                            
+                                            <div class="donor-info">
+                                                <h4>David Kim</h4>
+                                                <p class="donation-amount">$50</p>
+                                                <p class="donation-date">May 12, 2023</p>
+                                            </div>
+                                            <div class="donor-message">
+                                                <p>Every child deserves the tools to succeed.</p>
+                                            </div>
+                                        </div>
+                                        <!-- Additional donors would be loaded here -->
+                                    </div>
+                                    <div class="load-more">
+                                        <button class="btn btn-outline">View All Donors</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campaign-sidebar">
+                    <div class="funding-progress">
+                        <div class="progress-stats">
+                            <div class="raised">
+                                <h3 id="amount-raised">$15,000</h3>
+                                <p>raised of $20,000 goal</p>
+                            </div>
+                            <div class="percent">
+                                <h3 id="percent-raised">75%</h3>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress" style="width: 75%"></div>
+                        </div>
+                        <div class="progress-details">
+                            <div class="detail">
+                                <i class="fas fa-user"></i>
+                                <div>
+                                    <span id="donor-count">48</span>
+                                    <p>Donors</p>
+                                </div>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div>
+                                    <span id="days-left">15</span>
+                                    <p>Days Left</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="donation-form">
+                        <h3>Make a Donation</h3>
+                        <form  action="api/donations.php" method="post">
+                            <input type="hidden" name="campaign_id" id="campaign_id" value="1">
+                            <div class="donation-amounts">
+                                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                                <button type="button" class="amount-btn" data-amount="50">$50</button>
+                                <button type="button" class="amount-btn" data-amount="100">$100</button>
+                                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                                <button type="button" class="amount-btn custom-amount-btn">Custom</button>
+                            </div>
+                            <div class="custom-amount">
+                                <label for="custom_amount">Enter amount</label>
+                                <div class="input-with-icon">
+                                    <i class="fas fa-dollar-sign"></i>
+                                    <input type="number" id="custom_amount" name="amount" min="1" placeholder="Enter amount">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="donor_name">Name (Optional)</label>
+                                <input type="text" id="donor_name" name="donor_name">
+                            </div>
+                            <div class="form-group">
+                                <label for="donor_email">Email Address</label>
+                                <input type="email" id="donor_email" name="donor_email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="donor_message">Leave a Comment (Optional)</label>
+                                <textarea id="donor_message" name="donor_message" rows="3"></textarea>
+                            </div>
+                            <div class="form-group anonymous">
+                                <input type="checkbox" id="anonymous" name="anonymous">
+                                <label for="anonymous">Make this donation anonymous</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block donate-btn">Donate Now</button>
+                        </form>
+                    </div>
+
+                    <div class="share-campaign">
+                        <h3>Share This Campaign</h3>
+                        <p>Help spread the word and reach more donors!</p>
+                        <div class="share-buttons">
+                            <a href="#" class="btn-share facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                            <a href="#" class="btn-share twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                            <a href="#" class="btn-share email"><i class="fas fa-envelope"></i> Email</a>
+                        </div>
+                        <div class="copy-link">
+                            <input type="text" id="campaign-link" value="https://fundraiser.com/campaign/school-supplies" readonly>
+                            <button id="copy-link-btn" class="btn btn-outline"><i class="fas fa-copy"></i> Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="campaign-organizer">
+                        <h3>Campaign Organizer</h3>
+                        <div class="organizer-info">
+                            <img src="images/creator-avatar.jpg" alt="Campaign Creator" class="organizer-avatar">
+                            <div>
+                                <h4 id="organizer-name">John Smith</h4>
+                                <p>Education Advocate</p>
+                                <a href="#" class="contact-link">Contact</a>
+                            </div>
+                        </div>
+                        <div class="organizer-verification">
+                            <i class="fas fa-check-circle"></i> Verified Organizer
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>About FundRaiser</h3>
+                    <p>FundRaiser is a platform dedicated to helping individuals and organizations raise funds for causes that matter.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="campaigns.html">Campaigns</a></li>
+                        <li><a href="how-it-works.html">How It Works</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="campaigns.html?category=education">Education</a></li>
+                        <li><a href="campaigns.html?category=medical">Medical</a></li>
+                        <li><a href="campaigns.html?category=environment">Environment</a></li>
+                        <li><a href="campaigns.html?category=community">Community</a></li>
+                        <li><a href="campaigns.html?category=emergency">Emergency Relief</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Fundraiser St,Trichy,TamilNadu.</p>
+                    <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                    <p><i class="fas fa-envelope"></i> info@fundraiser.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 FundRaiser. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/campaign-details.js"></script>
+</body>
+</html>
